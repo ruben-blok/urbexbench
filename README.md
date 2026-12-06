@@ -18,19 +18,19 @@ Each model is evaluated twice where possible: **reasoning disabled** (`none`) an
 | 5    | gemini-3.1-flash-lite-preview  | none    | 70.0% |
 | 6    | gemini-3.1-flash-lite-preview  | minimal | 70.0% |
 | 7    | gpt-5.6-luna                   | low     | 69.5% |
-| 8    | qwen3-vl-30b-a3b-instruct      | none    | 68.0% |
-| 9    | deepseek-v4.1-flash            | none    | 68.0% |
+| 8    | deepseek-v4.1-flash            | none    | 68.5% |
+| 9    | qwen3-vl-30b-a3b-instruct     | none    | 68.0% |
 | 10   | gpt-5.6-luna                   | none    | 67.5% |
 | 11   | mimo-v2.5                      | minimal | 67.5% |
 | 12   | qwen3-vl-32b-instruct          | none    | 66.5% |
 | 13   | nemotron-3-nano-omni-30b-a3b-reasoning:free | none    | 66.5% |
 | 14   | nemotron-3-nano-omni-30b-a3b-reasoning:free | minimal | 66.5% |
-| 15   | gemma-4-31b-it                 | minimal | 66.0% |
-| 16   | gemma-4-26b-a4b-it             | none    | 65.5% |
+| 15   | deepseek-v4.1-flash            | low     | 66.5% |
+| 16   | gemma-4-31b-it                 | minimal | 66.0% |
 | 17   | mimo-v2.5                      | none    | 65.5% |
-| 18   | gemma-4-26b-a4b-it             | minimal | 64.5% |
-| 19   | deepseek-v4-flash-vision-exp   | low     | 64.5% |
-| 20   | deepseek-v4.1-flash            | low     | 64.5% |
+| 18   | gemma-4-26b-a4b-it             | none    | 65.5% |
+| 19   | gemma-4-26b-a4b-it             | minimal | 64.5% |
+| 20   | deepseek-v4-flash-vision-exp   | low     | 64.5% |
 | 21   | gemma-4-31b-it                 | none    | 62.5% |
 
 \* Reasoning effort per run is the lowest supported by each endpoint, derived from OpenRouter's model catalog (`none` where disabling is allowed, otherwise `minimal`/`low` as advertised). The `stealth/ox-alpha` endpoint was decommissioned and is no longer evaluated. The accuracy-vs-cost chart plots both runs per model: blue = reasoning off, green = reasoning on (lowest effort).
